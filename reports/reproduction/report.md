@@ -133,12 +133,12 @@ exposed by the orchestration logs.
 ## Lineage and limitations
 
 The stacked tree progressed through the
-[historical baseline](https://github.com/MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment/tree/orx/historical-judged-baseline-audit),
-[privacy-factor certificate](https://github.com/MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment/tree/orx/exact-privacy-factor-and-lower-bound-certificate),
-[uniform-convergence certificates](https://github.com/MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment/tree/orx/exact-uniform-convergence-and-corruption-order-c),
-[named-algorithm checks](https://github.com/MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment/tree/orx/named-offline-and-online-alignment-algorithm-cer),
+[historical baseline](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment/tree/historical/judged-baseline),
+[privacy-factor certificate](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment/tree/audit/claim3-privacy-optimality),
+[uniform-convergence certificates](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment/tree/audit/claims1-2-4-uniform-convergence),
+[named-algorithm checks](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment/tree/audit/claims5-6-alignment-algorithms),
 and the
-[release candidate](https://github.com/MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment/tree/orx/evaluator-visible-release-candidate-and-red-team).
+[release candidate](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment/tree/release/evaluator-candidate).
 
 The reproduction does not claim empirical performance on a large language
 model. That is not what the selected theoretical claims quantify. The finite
