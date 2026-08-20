@@ -4,6 +4,14 @@
 
 Independent claim-by-claim reproduction audit for [*Improved Bounds for Private and Robust Alignment*](https://arxiv.org/abs/2512.23816), by Wenqian Weng, Yi He, and Xingyu Zhou. This repository is an audit and reproduction workspace; it is not the authors' official implementation.
 
+## Audit status
+
+`PARTIAL_C1_C4_C6_VERIFIED_C5_RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED_HISTORICAL_SCORE_0_OF_12_NO_CURRENT_SCORE`
+
+Claims 1–4 and 6 are verified within the published symbolic and finite-policy scopes. Claim 5 is deliberately split: the PrivXPO rate and named-algorithm objective checks pass, the broad “first online private alignment” clause is falsified by arXiv:2510.13512, and the narrower “first private-and-robust online” reading was not contradicted in the audited pre-paper corpus. The historical 0/12 judge result is preserved; the 8/12–12/12 values are forecasts only. There is no current judge score claim or author endorsement claim.
+
+The maintained dossier is [`STATUS.md`](STATUS.md), with claim production paths in [`CLAIM_EVIDENCE.md`](CLAIM_EVIDENCE.md), source pins in [`SOURCE_AUDIT.md`](SOURCE_AUDIT.md), environment details in [`ENVIRONMENT.md`](ENVIRONMENT.md), and a machine-checkable final audit in [`verify_final.py`](verify_final.py).
+
 ## Paper in one paragraph
 
 The paper studies language-model alignment when binary preference labels are subject to local differential privacy and adversarial corruption. It analyzes privacy-first and corruption-first orderings, proves improved uniform-convergence bounds for log loss and square loss, and derives offline and online alignment guarantees. The recurring privacy factor is

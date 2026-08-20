@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Improved Bounds for Private and Robust Alignment"
+message: "If you use the paper, please cite the authors. If you use this reproduction audit, cite this repository as well."
+type: article
+authors:
+  - family-names: Weng
+    given-names: Wenqian
+  - family-names: He
+    given-names: Yi
+  - family-names: Zhou
+    given-names: Xingyu
+year: 2026
+url: https://arxiv.org/abs/2512.23816
+repository-code: https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment
+preferred-citation:
+  type: article
+  title: "Improved Bounds for Private and Robust Alignment"
+  authors:
+    - family-names: Weng
+      given-names: Wenqian
+    - family-names: He
+      given-names: Yi
+    - family-names: Zhou
+      given-names: Xingyu
+  year: 2026
+  url: https://arxiv.org/abs/2512.23816

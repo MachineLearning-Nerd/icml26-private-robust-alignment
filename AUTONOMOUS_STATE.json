@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "repository": "MachineLearning-Nerd/icml26-private-robust-alignment",
+  "old_repository": "MachineLearning-Nerd/icml26-repro-r3PKGNlKET-improved-bounds-for-private-and-robust-alignment",
+  "paper": "2512.23816",
+  "overall_status": "PARTIAL_C1_C4_C6_VERIFIED_C5_RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED_HISTORICAL_SCORE_0_OF_12_NO_CURRENT_SCORE",
+  "canonical_identity": "MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>",
+  "expected_branches": [
+    "audit/claim3-privacy-optimality",
+    "audit/claims1-2-4-uniform-convergence",
+    "audit/claims5-6-alignment-algorithms",
+    "historical/judged-baseline",
+    "main",
+    "release/evaluator-candidate"
+  ],
+  "branch_count_expected": 6,
+  "reachable_commit_count_expected": 17,
+  "recovery_bundle": {
+    "path": "/tmp/icml-private-robust-before-normalization.DWZTUf/icml-private-robust-before-normalization.bundle",
+    "sha256": "4300842bf6af9aa4e22dab3e9b3aac209fc1b691ef0f94c12c63f32598faeb09"
+  },
+  "historical_score": "0/12",
+  "current_score_claim": false,
+  "publication_allowed": false,
+  "fresh_clone_verifier_expected": "FINAL_AUDIT=VERIFIED branches=6 commits=17 claims=C1:C4_C6_verified,C5_rate_verified_broad_novelty_falsified historical_score=0/12 current_score_claim=false publication_allowed=false"
+}

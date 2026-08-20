@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "paper": {
+    "title": "Improved Bounds for Private and Robust Alignment",
+    "arxiv": "2512.23816",
+    "authors": ["Wenqian Weng", "Yi He", "Xingyu Zhou"]
+  },
+  "overall_status": "PARTIAL_C1_C4_C6_VERIFIED_C5_RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED_HISTORICAL_SCORE_0_OF_12_NO_CURRENT_SCORE",
+  "claims": [
+    {
+      "id": "C1",
+      "paper_anchor": "Lemma 3.1",
+      "producer": "reproduction/claims/log_loss_reduction.py",
+      "status": "VERIFIED_SCOPED_HIGH",
+      "evidence": "Likelihood-ratio supermartingale and randomized-response contraction reconstruct the c(epsilon)^2 private MLE cost.",
+      "control": "Wrong private-density control fails as intended.",
+      "boundary": "Universal certificate plus exact fixture, not a proof-assistant kernel artifact."
+    },
+    {
+      "id": "C2",
+      "paper_anchor": "Lemma 3.3",
+      "producer": "reproduction/claims/corruption_order.py",
+      "status": "VERIFIED_SCOPED_HIGH",
+      "evidence": "CTL/LTC conditional means, time-uniform square-loss certificate, prior comparison, and 1,600 exact rational cases pass.",
+      "control": "Swapped-order and endpoint controls pass.",
+      "boundary": "Finite exact conformance plus symbolic theorem instantiation."
+    },
+    {
+      "id": "C3",
+      "paper_anchor": "Privacy-factor optimality statement",
+      "producer": "reproduction/claims/privacy_factor.py",
+      "status": "VERIFIED_SCOPED_HIGH",
+      "evidence": "Exact contraction, attainable estimator variance, and estimator-independent two-point Le Cam lower bound match Omega(c(epsilon)^2/n).",
+      "control": "Two-point and variance controls agree at n=64.",
+      "boundary": "Finite exact witness plus general symbolic result."
+    },
+    {
+      "id": "C4",
+      "paper_anchor": "Theorem 4.4 and CTL/LTC definitions",
+      "producer": "reproduction/claims/corruption_order.py",
+      "status": "VERIFIED_SCOPED_HIGH",
+      "evidence": "Both corruption orderings, uniform bounds, endpoint adversaries, and the squared LTC/CTL term ratio pass.",
+      "control": "Swapped-order negative control fails as required.",
+      "boundary": "Stated scalar domain and finite exact fixtures."
+    },
+    {
+      "id": "C5",
+      "paper_anchor": "Theorems 5.2–5.3 and named online algorithms",
+      "producer": "reproduction/claims/alignment_algorithms.py and space/evidence/claim_5/novelty_search.json",
+      "status": "RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED",
+      "evidence": "PrivXPO rate and finite objectives pass; POKL-RLHF Algorithm 2 in arXiv:2510.13512 is earlier online locally private alignment with an online logarithmic-regret guarantee.",
+      "control": "Printed/corrected SquareXPO objective controls distinguish the algorithmic rate from novelty wording.",
+      "boundary": "The narrower first private-and-robust online reading was not contradicted in the audited pre-target corpus."
+    },
+    {
+      "id": "C6",
+      "paper_anchor": "Offline alignment theorems and objectives",
+      "producer": "reproduction/claims/alignment_algorithms.py",
+      "status": "VERIFIED_SCOPED_HIGH",
+      "evidence": "PrivChiPO and SquareChiPO finite-policy objectives select expected policies and retain kappa(pi*) with the stated alpha terms.",
+      "control": "Independent checker and failing objective control pass.",
+      "boundary": "Finite-policy theorem-to-suboptimality substitutions, not a new judge result."
+    }
+  ]
+}

@@ -17,7 +17,7 @@ This repository was migrated from opaque OpenResearch-generated branch names to 
 
 - All former `orx/*` remote branches were deleted after their clean replacements were pushed.
 - Every live branch contains this file and the claim-focused README.
-- Branch tips and historical commits were normalized to `MachineLearning-Nerd <37579156+MachineLearning-Nerd@users.noreply.github.com>`.
+- Branch tips and historical commits were normalized to `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>`.
 - The renamed repository is [`MachineLearning-Nerd/icml26-private-robust-alignment`](https://github.com/MachineLearning-Nerd/icml26-private-robust-alignment).
 - The evaluator's historical Space identifier `DineshAI/r3PKGNlKET` is intentionally retained in the release metadata; it is not a GitHub username or branch name.
 
@@ -32,4 +32,4 @@ git show "<branch>:branch-audit.md" >/dev/null
 git log "<branch>" --format='%an <%ae>' | sort -u
 ```
 
-The expected identity is `MachineLearning-Nerd <37579156+MachineLearning-Nerd@users.noreply.github.com>`. Scientific status and limitations are documented in the claim ledger rather than inferred from branch names.
+The expected identity is `MachineLearning-Nerd <MachineLearning-Nerd@users.noreply.github.com>`. Scientific status and limitations are documented in the claim ledger rather than inferred from branch names.

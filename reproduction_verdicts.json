@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "overall_status": "PARTIAL_C1_C4_C6_VERIFIED_C5_RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED_HISTORICAL_SCORE_0_OF_12_NO_CURRENT_SCORE",
+  "claim_statuses": {
+    "C1": "VERIFIED_SCOPED_HIGH",
+    "C2": "VERIFIED_SCOPED_HIGH",
+    "C3": "VERIFIED_SCOPED_HIGH",
+    "C4": "VERIFIED_SCOPED_HIGH",
+    "C5": "RATE_VERIFIED_BROAD_NOVELTY_FALSIFIED_NARROW_NOVELTY_UNCONTRADICTED",
+    "C6": "VERIFIED_SCOPED_HIGH"
+  },
+  "historical_external_results": {
+    "baseline": {
+      "score": "0/12",
+      "source": ".openresearch/artifacts/baseline/live_verdict_filtered.json",
+      "revision": "340d714e1848fb38fa63552937f6a1467560c61c",
+      "current_score_claim": false
+    },
+    "forecast": {
+      "range": "8/12-12/12",
+      "best_supported_possible": "12/12",
+      "is_judge_result": false,
+      "current_score_claim": false
+    }
+  },
+  "publication": {
+    "publication_allowed": false,
+    "author_endorsement_claimed": false,
+    "current_score_claim": false,
+    "reason": "The repository preserves a historical score only; the evaluator has not assessed a current score."
+  },
+  "novelty_scope": {
+    "broad_first_online_private": "FALSIFIED",
+    "narrow_first_private_and_robust_online": "UNCONTRADICTED_IN_AUDITED_PRE_TARGET_CORPUS",
+    "counterexample": "arXiv:2510.13512"
+  },
+  "scientific_verifier": {
+    "path": "reproduction/runner.py",
+    "fixed_command": "uv run --frozen python -m reproduction.runner",
+    "release_report": "space/release/release_report.md"
+  }
+}
